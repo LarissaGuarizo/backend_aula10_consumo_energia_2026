@@ -27,14 +27,14 @@ const atualizar = (req, res) => {
     const { usuarioId, local, equipamento, consumoKwh, mesReferencia, status } = req.body;
 
     db.query(
-        'UPDATE usuario SET nome = ?, email = ?, senha = ? WHERE id = ?',
-        [usuarioId, local, equipamento, consumoKwh, mesReferencia, status, id],
+        'UPDATE consumo SET usuarioId = ?, local = ?, equipamento = ?, consumoKwh = ?, mesReferencia = ?, status = ?, id',
+               [usuarioId, local, equipamento, consumoKwh, mesReferencia, status, id],
         (error, result) => {
             if (error) {
                 return res.status(400).json({ erro: error.message });
             }
             if (result.affectedRows === 0) {
-                return res.status(404).json({ erro: 'Usuario não encontrado' });
+                return res.status(404).json({ erro: 'Consumo não encontrado' });
             }
             res.json({ mensagem: 'Atualizado com sucesso!' });
         }
@@ -44,12 +44,12 @@ const atualizar = (req, res) => {
     const excluir = (req, res) => {
   const { id } = req.params;
 
-  db.query('DELETE FROM usoia WHERE id = ?', [id], (error, result) => {
+  db.query('DELETE FROM consumo WHERE id = ?', [id], (error, result) => {
     if (error) {
       return res.status(500).json({ erro: error.message });
     }
     if (result.affectedRows === 0) {
-      return res.status(404).json({ erro: 'Uso de ia não encontrado' });
+      return res.status(404).json({ erro: 'Consumo não encontrado' });
     }
     res.json({ mensagem: 'Excluído com sucesso!' });
   });
