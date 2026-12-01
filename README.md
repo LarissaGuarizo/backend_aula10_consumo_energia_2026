@@ -73,11 +73,11 @@ node server.js
 ![Listar Usos](listar_consumo_energia.png)
 
 * **Cadastrar**
-![Cadastrar Uso](cadastrar_usos_IA.png)
+![Cadastrar Uso](consumo_cadastrar.png)
 
 * **Atualizar**
-![Atualizar Uso](atualizar_usos_IA.png)
+![Atualizar Uso](atualizar.png)
 
 * **Excluir**
-![Excluir Uso](excluir_usos_IA.png)
+![Excluir Uso](consumo_excluir.png)
 
