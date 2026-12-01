@@ -70,14 +70,14 @@ node server.js
 ### Usos de IA
 
 * **Listar**
-![Listar Usos](listar_consumo_energia.png)
+![Listar Usos](consumo_listar.png)
 
 * **Cadastrar**
-![Cadastrar Uso](cadastrar_usos_IA.png)
+![Cadastrar Uso](consumo_cadastrar.png)
 
 * **Atualizar**
 ![Atualizar Uso](atualizar_usos_IA.png)
 
 * **Excluir**
-![Excluir Uso](excluir_usos_IA.png)
+![Excluir Uso](consumo_excluir.png)
 
