@@ -83,3 +83,6 @@ node server.js
 * **Excluir**
 ![Excluir Uso](consumo_excluir.png)
 
+## Diagrama de classes
+![Diagrama](diagrama.png)
+
