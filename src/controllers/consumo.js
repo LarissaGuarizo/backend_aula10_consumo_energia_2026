@@ -11,8 +11,9 @@ const listar = (req, res) => {
 
 const cadastrar = (req, res) => {
     const { usuarioId, local, equipamento, consumoKwh, mesReferencia, status } = req.body;
+
     db.query(
-        'INSERT INTO usuario (usuarioId, local, equipamento, consumoKwh, mesReferencia, status) VALUES (?, ?, ?, ?, ?, ?)',
+        'INSERT INTO consumo (usuarioId, local, equipamento, consumoKwh, mesReferencia, status) VALUES (?, ?, ?, ?, ?, ?)',
         [usuarioId, local, equipamento, consumoKwh, mesReferencia, status],
         (error, result) => {
             if (error) {
@@ -22,6 +23,8 @@ const cadastrar = (req, res) => {
         }
     );
 };
+
+
 const atualizar = (req, res) => {
     const { id } = req.params;
     const { usuarioId, local, equipamento, consumoKwh, mesReferencia, status } = req.body;

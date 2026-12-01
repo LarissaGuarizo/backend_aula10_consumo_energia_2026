@@ -1,4 +1,4 @@
-drop database if exists ;
+
 create database gestao_consumo;
 use gestao_consumo;
 -- DDL Criação das tabelas
