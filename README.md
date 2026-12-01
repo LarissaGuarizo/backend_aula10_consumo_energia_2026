@@ -70,7 +70,7 @@ node server.js
 ### Usos de IA
 
 * **Listar**
-![Listar Usos](consumo_listar.png)
+![Listar Usos](listar_consumo_energia.png)
 
 * **Cadastrar**
 ![Cadastrar Uso](consumo_cadastrar.png)
