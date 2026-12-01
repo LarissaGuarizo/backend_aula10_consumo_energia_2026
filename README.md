@@ -76,7 +76,9 @@ node server.js
 ![Cadastrar Uso](consumo_cadastrar.png)
 
 * **Atualizar**
+  
 ![Atualizar Uso](atualizar.png)
+
 
 * **Excluir**
 ![Excluir Uso](consumo_excluir.png)
